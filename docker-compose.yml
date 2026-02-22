@@ -1,0 +1,10 @@
+services:
+  mcp-atlassian:
+    build: .
+    environment:
+      - JIRA_URL=${JIRA_URL}
+      - JIRA_EMAIL=${JIRA_EMAIL}
+      - JIRA_TOKEN=${JIRA_TOKEN}
+      - CONFLUENCE_URL=${CONFLUENCE_URL}
+    stdin_open: true
+    tty: true

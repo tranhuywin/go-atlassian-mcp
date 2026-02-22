@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Initialize",
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "initialize"
+    }
+  },
+  {
+    "name": "List Tools",
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "tools/list"
+    }
+  },
+  {
+    "name": "Get Jira Issue",
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "tools/call",
+      "params": {
+        "name": "get_issue",
+        "arguments": {
+          "key": "PROJECT-123"
+        }
+      }
+    }
+  },
+  {
+    "name": "Search Jira Issues",
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "tools/call",
+      "params": {
+        "name": "search_issues",
+        "arguments": {
+          "jql": "project = PROJECT AND status = Open"
+        }
+      }
+    }
+  },
+  {
+    "name": "Get Confluence Page by ID",
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "method": "tools/call",
+      "params": {
+        "name": "get_confluence_page",
+        "arguments": {
+          "page_id": "123456789"
+        }
+      }
+    }
+  },
+  {
+    "name": "Get Confluence Page by Title",
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "method": "tools/call",
+      "params": {
+        "name": "get_confluence_page",
+        "arguments": {
+          "title": "API Documentation",
+          "space_key": "DEV"
+        }
+      }
+    }
+  },
+  {
+    "name": "Search Confluence Content",
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 7,
+      "method": "tools/call",
+      "params": {
+        "name": "search_confluence",
+        "arguments": {
+          "query": "text ~ \"authentication\" AND space = DEV"
+        }
+      }
+    }
+  },
+  {
+    "name": "List Confluence Spaces",
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 8,
+      "method": "tools/call",
+      "params": {
+        "name": "list_confluence_spaces",
+        "arguments": {}
+      }
+    }
+  }
+] 
